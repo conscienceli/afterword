@@ -100,27 +100,28 @@
     </header>
 
     <section id="zh">
-      <span class="pill">最后更新：2026 年 12 月 25 日</span>
+      <span class="pill">最后更新：2026 年 12 月 26 日</span>
       <h2>隐私政策</h2>
       <p><strong>余音（Afterword）是一款完全在您的 Mac 本地运行的录音与文字整理应用。</strong>我们不运营任何云端服务器，不要求注册账号，也不会收集、上传或分析您的任何个人数据。</p>
 
       <h3>1. 录音、文稿与声纹数据</h3>
       <ul>
-        <li>您的全部音频、视频、转写文稿、编辑记录、自定义词表和已登记的发言人声纹均仅保存在您本机的应用沙盒目录中。</li>
-        <li>语音转文字、发言人区分和语义搜索全部使用内置离线模型在您的 Apple Silicon 芯片上本地完成，原始声音和文字永远不会离开您的电脑。</li>
-        <li>如果您主动在设置中选择将已完成录音存放到您的 iCloud 云盘或其他文件夹，这些文件仅由 macOS 系统在您自己的个人云盘或指定磁盘中同步与保存，开发者无法访问。</li>
+        <li>您的全部音频、视频、转写文稿、编辑记录、自定义词表和已登记的发言人声纹，默认只保存在您本机的应用沙盒目录中。</li>
+        <li>语音转文字、发言人区分和语义搜索全部使用内置离线模型在您的 Apple Silicon 芯片上本地完成，余音不会把声音或文字发送到任何地方。</li>
+        <li>如果您主动在设置中选择将已完成录音存放到您的 iCloud 云盘或其他文件夹，录音和对应的文稿会存到那里，仅由 macOS 系统在您自己的个人云盘或指定磁盘中同步与保存，开发者无法访问。</li>
       </ul>
 
       <h3>2. 系统权限说明</h3>
       <ul>
         <li><strong>麦克风权限</strong>：仅在您开启麦克风录制时用于采集本机房间内的声音。</li>
-        <li><strong>屏幕与系统音频录制权限</strong>：仅用于捕获 Mac 播放的系统声音（例如在线会议对方发言）。余音从不采集、保存或传输任何屏幕画面。</li>
+        <li><strong>屏幕与系统音频录制权限</strong>：用于捕获 Mac 播放的系统声音（例如在线会议对方发言）。只有在您打开“同时录下屏幕”时，才会录下屏幕画面；这一项默认关闭。画面与声音存在同一个文件里，同样不会发送到任何地方。</li>
         <li><strong>会议检测（macOS 14.4 及以上）</strong>：开启后仅读取系统音频进程状态以判断会议应用是否开始/结束通话，在开始录制前不会监听或记录任何声音内容。</li>
+        <li><strong>输入监控权限（可选）</strong>：仅在您打开“语音输入”并选择 FN、右 ⌥ 或右 ⌘ 作为按键时需要，用于得知该按键是否按下。余音只接收 ⌘、⌥、⌃、⇧、FN 的状态变化，不会接收、记录或传输您输入的任何内容。语音输入的声音与文字不会保存，识别出的文字只放入剪贴板。</li>
       </ul>
 
       <h3>3. 应用内购买与网络访问</h3>
       <ul>
-        <li>余音本身不申请客户端网络权限。应用内买断购买与恢复购买完全由苹果公司的 App Store（StoreKit 2）系统服务处理，开发者不会接触您的支付信息或 Apple ID 隐私数据，仅获知本设备是否已解锁完整版。</li>
+        <li>余音本身不申请客户端网络权限。应用内买断购买与恢复购买完全由苹果公司的 App Store（StoreKit 2）系统服务处理，开发者不会接触您的支付信息或 Apple ID 隐私数据，仅获知本设备是否已解锁 Pro。</li>
         <li>本应用不包含任何第三方广告、统计 SDK 或跨应用追踪代码。</li>
       </ul>
     </section>
@@ -134,16 +135,17 @@
 
       <h3>1. Recordings, Transcripts &amp; Voice Profiles</h3>
       <ul>
-        <li>All recordings, transcripts, edits, custom vocabulary, and saved speaker voice profiles stay exclusively on your Mac inside the app sandbox.</li>
-        <li>Speech transcription, speaker diarization, and semantic search run locally on Apple Silicon using bundled offline models. Your audio and text never leave your computer.</li>
-        <li>If you explicitly choose to keep finished recordings in your own iCloud Drive or another folder, macOS manages syncing directly to your personal storage. The developer never has access to it.</li>
+        <li>All recordings, transcripts, edits, custom vocabulary, and saved speaker voice profiles are kept on your Mac, inside the app sandbox, unless you choose another place.</li>
+        <li>Speech transcription, speaker diarization, and semantic search run locally on Apple Silicon using bundled offline models. Afterword never sends your audio or text anywhere.</li>
+        <li>If you explicitly choose to keep finished recordings in your own iCloud Drive or another folder, the recordings and their transcripts are stored there, and macOS manages syncing directly to your personal storage. The developer never has access to it.</li>
       </ul>
 
       <h3>2. System Permissions</h3>
       <ul>
         <li><strong>Microphone</strong>: Used only while recording when the microphone source is turned on.</li>
-        <li><strong>Screen &amp; System Audio Recording</strong>: Used strictly to capture system audio (such as the other side of a call). Afterword never captures, stores, or transmits screen pixels.</li>
+        <li><strong>Screen &amp; System Audio Recording</strong>: Used to capture system audio (such as the other side of a call). The screen is recorded only if you turn on “Record the screen too”, which is off by default. The picture is kept in the same file as the sound and is never sent anywhere either.</li>
         <li><strong>Meeting Detection (macOS 14.4+)</strong>: When enabled, checks only whether supported meeting apps have an active audio session to prompt or start/stop recording. No audio is heard until recording starts.</li>
+        <li><strong>Input Monitoring (optional)</strong>: Needed only if you turn on Dictation and choose FN, the right ⌥ or the right ⌘ for it, to know whether that key is down. Afterword receives changes of ⌘, ⌥, ⌃, ⇧ and FN and nothing else; what you type is never received, recorded or sent. Neither the sound nor the words of a dictation are kept; the words are placed on the clipboard.</li>
       </ul>
 
       <h3>3. In-App Purchase &amp; Telemetry</h3>
